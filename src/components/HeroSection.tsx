@@ -24,8 +24,8 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
           className="h-full w-full object-cover object-center scale-[1.02]"
         />
         {/* Measured contrast scrims in deep Thai teal */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#063138]/92 via-[#063138]/72 to-[#063138]/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#063138] via-transparent to-[#063138]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#063138]/88 via-[#063138]/55 to-[#063138]/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#063138]/90 via-transparent to-[#063138]/35" />
       </div>
 
       {/* Hero Editorial Content */}
@@ -33,9 +33,9 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
         <div className="max-w-3xl">
           {/* Subtle Thai-inspired ornamental lead-in */}
           <motion.div
-            initial={{opacity: 0, y: 14}}
+            initial={{opacity: 1, y: 8}}
             animate={{opacity: 1, y: 0}}
-            transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+            transition={{duration: 0.5, ease: [0.16, 1, 0.3, 1]}}
             className="flex items-center gap-3 mb-6 text-sm tracking-wide text-[#afa88c]"
           >
             <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">
@@ -48,9 +48,9 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
           </motion.div>
 
           <motion.h1
-            initial={{opacity: 0, y: 18}}
+            initial={{opacity: 1, y: 10}}
             animate={{opacity: 1, y: 0}}
-            transition={{duration: 0.7, delay: 0.08, ease: [0.16, 1, 0.3, 1]}}
+            transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="font-serif text-[clamp(2.35rem,5vw,4.35rem)] leading-[1.08] font-medium tracking-tight text-[#f8f6ef] mb-6"
           >
             The Taste of Thailand,
@@ -61,19 +61,19 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
           </motion.h1>
 
           <motion.p
-            initial={{opacity: 0, y: 18}}
+            initial={{opacity: 1, y: 10}}
             animate={{opacity: 1, y: 0}}
-            transition={{duration: 0.7, delay: 0.16, ease: [0.16, 1, 0.3, 1]}}
-            className="text-base sm:text-lg lg:text-xl leading-relaxed text-[#f8f6ef]/90 max-w-xl mb-10"
+            transition={{duration: 0.55, delay: 0.05, ease: [0.16, 1, 0.3, 1]}}
+            className="text-base sm:text-lg lg:text-xl leading-relaxed text-[#f8f6ef]/95 max-w-xl mb-10"
           >
             Authentic Thai flavors, homemade with heart. Discover a little taste
             of Thailand at Sukumvit.
           </motion.p>
 
           <motion.div
-            initial={{opacity: 0, y: 18}}
+            initial={{opacity: 1, y: 10}}
             animate={{opacity: 1, y: 0}}
-            transition={{duration: 0.7, delay: 0.24, ease: [0.16, 1, 0.3, 1]}}
+            transition={{duration: 0.55, delay: 0.1, ease: [0.16, 1, 0.3, 1]}}
             className="flex flex-wrap items-center gap-4"
           >
             <button

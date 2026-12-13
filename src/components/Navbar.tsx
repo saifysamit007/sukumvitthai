@@ -47,8 +47,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
         scrolled || mobileOpen
-          ? 'bg-[#063138]/95 backdrop-blur-md border-b border-[#afa88c]/20 shadow-lg shadow-black/20'
-          : 'bg-gradient-to-b from-[#063138]/80 to-transparent border-b border-transparent'
+          ? 'bg-[#063138] border-b border-[#afa88c]/25'
+          : 'bg-gradient-to-b from-[#063138]/65 to-transparent border-b border-transparent'
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10 h-16 lg:h-20 flex items-center justify-between gap-8">

@@ -5,15 +5,15 @@ export function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="py-24 lg:py-32 bg-[#042429] border-t border-[#afa88c]/15 overflow-hidden"
+      className="py-24 lg:py-32 bg-[#0a4147] border-t border-[#afa88c]/15 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Editorial Heading */}
         <motion.div
-          initial={{opacity: 0, y: 20}}
+          initial={{opacity: 1, y: 12}}
           whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, margin: '-80px'}}
-          transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+          viewport={{once: true, amount: 0.05}}
+          transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="max-w-3xl mb-14 lg:mb-18"
         >
           <p className="text-sm tracking-wide text-[#afa88c] mb-3">
@@ -36,13 +36,13 @@ export function ExperienceSection() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           {/* Left Vertical Portrait — Fresh Ingredients */}
           <motion.div
-            initial={{opacity: 0, y: 24}}
+            initial={{opacity: 1, y: 12}}
             whileInView={{opacity: 1, y: 0}}
-            viewport={{once: true, margin: '-60px'}}
-            transition={{duration: 0.65, ease: [0.16, 1, 0.3, 1]}}
+            viewport={{once: true, amount: 0.05}}
+            transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="md:col-span-5 flex flex-col"
           >
-            <div className="relative flex-1 overflow-hidden bg-[#0a4147] border border-[#afa88c]/20 aspect-[3/4] md:aspect-auto md:min-h-[520px]">
+            <div className="relative flex-1 overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[3/4] md:aspect-auto md:min-h-[520px]">
               <img
                 src={RESTAURANT_IMAGES.ingredients}
                 alt="Fresh Thai lemongrass, galangal, makrut lime leaves, chilies, and granite mortar and pestle"
@@ -50,7 +50,7 @@ export function ExperienceSection() {
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/95 via-[#063138]/55 to-transparent">
+              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/90 via-[#063138]/40 to-transparent">
                 <p className="font-serif text-xl text-[#f8f6ef] mb-1">
                   Fresh Aromatics &amp; Herbs
                 </p>
@@ -65,11 +65,11 @@ export function ExperienceSection() {
           <div className="md:col-span-7 flex flex-col gap-6 lg:gap-8">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 flex-1">
               <motion.div
-                initial={{opacity: 0, y: 24}}
+                initial={{opacity: 1, y: 12}}
                 whileInView={{opacity: 1, y: 0}}
-                viewport={{once: true, margin: '-60px'}}
-                transition={{duration: 0.65, delay: 0.08, ease: [0.16, 1, 0.3, 1]}}
-                className="relative overflow-hidden bg-[#0a4147] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
+                viewport={{once: true, amount: 0.05}}
+                transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
+                className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
               >
                 <img
                   src={RESTAURANT_IMAGES.padThai}
@@ -78,7 +78,7 @@ export function ExperienceSection() {
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
-                <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/90 via-[#063138]/40 to-transparent">
+                <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/85 via-[#063138]/30 to-transparent">
                   <p className="text-xs tracking-wide text-[#afa88c]">
                     Wok-Tossed Comfort
                   </p>
@@ -86,11 +86,11 @@ export function ExperienceSection() {
               </motion.div>
 
               <motion.div
-                initial={{opacity: 0, y: 24}}
+                initial={{opacity: 1, y: 12}}
                 whileInView={{opacity: 1, y: 0}}
-                viewport={{once: true, margin: '-60px'}}
-                transition={{duration: 0.65, delay: 0.14, ease: [0.16, 1, 0.3, 1]}}
-                className="relative overflow-hidden bg-[#0a4147] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
+                viewport={{once: true, amount: 0.05}}
+                transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
+                className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
               >
                 <img
                   src={RESTAURANT_IMAGES.greenCurry}
@@ -99,7 +99,7 @@ export function ExperienceSection() {
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
-                <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/90 via-[#063138]/40 to-transparent">
+                <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/85 via-[#063138]/30 to-transparent">
                   <p className="text-xs tracking-wide text-[#afa88c]">
                     Balanced Spice &amp; Coconut
                   </p>
@@ -108,11 +108,11 @@ export function ExperienceSection() {
             </div>
 
             <motion.div
-              initial={{opacity: 0, y: 24}}
+              initial={{opacity: 1, y: 12}}
               whileInView={{opacity: 1, y: 0}}
-              viewport={{once: true, margin: '-60px'}}
-              transition={{duration: 0.65, delay: 0.2, ease: [0.16, 1, 0.3, 1]}}
-              className="relative overflow-hidden bg-[#0a4147] border border-[#afa88c]/20 aspect-[16/9]"
+              viewport={{once: true, amount: 0.05}}
+              transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
+              className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[16/9]"
             >
               <img
                 src={RESTAURANT_IMAGES.heroFeast}
@@ -121,7 +121,7 @@ export function ExperienceSection() {
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/95 via-[#063138]/45 to-transparent flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/90 via-[#063138]/35 to-transparent flex flex-col sm:flex-row sm:items-end justify-between gap-2">
                 <div>
                   <p className="font-serif text-lg sm:text-xl text-[#f8f6ef]">
                     Gathered Around the Table

@@ -81,14 +81,14 @@ export function ContactSection({
   };
 
   return (
-    <section id="contact" className="py-24 lg:py-32 bg-[#063138]">
+    <section id="contact" className="py-24 lg:py-32 bg-[#0a4147]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Header */}
         <motion.div
-          initial={{opacity: 0, y: 20}}
+          initial={{opacity: 1, y: 12}}
           whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, margin: '-80px'}}
-          transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+          viewport={{once: true, amount: 0.05}}
+          transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
           <div className="max-w-2xl">
@@ -106,7 +106,7 @@ export function ContactSection({
           <button
             type="button"
             onClick={isEditing ? () => setIsEditing(false) : handleOpenEditor}
-            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm border border-[#afa88c]/40 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#0a4147] transition-colors whitespace-nowrap self-start md:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm border border-[#afa88c]/40 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap self-start md:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
           >
             <Edit3 className="w-4 h-4 text-[#afa88c]" />
             <span>{isEditing ? 'Close Editor' : 'Edit Details'}</span>
@@ -116,7 +116,7 @@ export function ContactSection({
         {notice && (
           <div
             role="status"
-            className="mb-8 px-5 py-3.5 bg-[#0a4147] border border-[#afa88c]/35 text-sm text-[#f8f6ef] flex items-center justify-between gap-4"
+            className="mb-8 px-5 py-3.5 bg-[#063138] border border-[#afa88c]/35 text-sm text-[#f8f6ef] flex items-center justify-between gap-4"
           >
             <span>{notice}</span>
             <button
@@ -131,7 +131,7 @@ export function ContactSection({
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
           {/* Left Column: Contact Details or Inline Editor */}
-          <div className="lg:col-span-6 bg-[#0a4147] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-[#063138] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between">
             {isEditing ? (
               <form onSubmit={handleSave} className="space-y-5">
                 <div className="flex items-center justify-between border-b border-[#afa88c]/20 pb-4">
@@ -451,7 +451,7 @@ export function ContactSection({
           </div>
 
           {/* Right Column: Google Maps Location Frame */}
-          <div className="lg:col-span-6 bg-[#0a4147] border border-[#afa88c]/20 flex flex-col overflow-hidden min-h-[380px]">
+          <div className="lg:col-span-6 bg-[#063138] border border-[#afa88c]/20 flex flex-col overflow-hidden min-h-[380px]">
             {!isPlaceholderValue(contactInfo.address) ? (
               <div className="flex-1 flex flex-col">
                 <iframe
@@ -461,7 +461,7 @@ export function ContactSection({
                   referrerPolicy="no-referrer-when-downgrade"
                   className="w-full flex-1 min-h-[340px] border-0 grayscale-[20%] contrast-[1.05]"
                 />
-                <div className="px-6 py-4 bg-[#042429] border-t border-[#afa88c]/20 flex items-center justify-between gap-4">
+                <div className="px-6 py-4 bg-[#063138] border-t border-[#afa88c]/20 flex items-center justify-between gap-4">
                   <span className="text-sm text-[#c5c2b2] truncate">
                     {contactInfo.address}
                   </span>
@@ -478,7 +478,7 @@ export function ContactSection({
                 </div>
               </div>
             ) : (
-              <div className="flex-1 p-8 sm:p-12 flex flex-col items-center justify-center text-center bg-[#042429]/60 relative">
+              <div className="flex-1 p-8 sm:p-12 flex flex-col items-center justify-center text-center bg-[#063138] relative">
                 {/* Architectural grid backdrop */}
                 <div
                   aria-hidden="true"
@@ -490,7 +490,7 @@ export function ContactSection({
                   }}
                 />
                 <div className="relative z-10 max-w-sm">
-                  <div className="w-14 h-14 mx-auto mb-5 border border-[#afa88c]/40 bg-[#063138] flex items-center justify-center text-[#afa88c]">
+                  <div className="w-14 h-14 mx-auto mb-5 border border-[#afa88c]/40 bg-[#0a4147] flex items-center justify-center text-[#afa88c]">
                     <MapPin className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif text-2xl text-[#f8f6ef] mb-2">

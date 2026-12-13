@@ -38,14 +38,14 @@ export function GallerySection() {
   const activeItem = activeIndex !== null ? GALLERY_ITEMS[activeIndex] : null;
 
   return (
-    <section id="gallery" className="py-24 lg:py-32 bg-[#063138]">
+    <section id="gallery" className="py-24 lg:py-32 bg-[#0a4147]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Header */}
         <motion.div
-          initial={{opacity: 0, y: 20}}
+          initial={{opacity: 1, y: 12}}
           whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, margin: '-80px'}}
-          transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+          viewport={{once: true, amount: 0.05}}
+          transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12"
         >
           <div>
@@ -69,16 +69,15 @@ export function GallerySection() {
               key={item.id}
               type="button"
               onClick={() => setActiveIndex(idx)}
-              initial={{opacity: 0, y: 20}}
+              initial={{opacity: 1, y: 12}}
               whileInView={{opacity: 1, y: 0}}
-              viewport={{once: true, margin: '-60px'}}
+              viewport={{once: true, amount: 0.05}}
               transition={{
-                duration: 0.55,
-                delay: Math.min(idx * 0.06, 0.3),
+                duration: 0.5,
                 ease: [0.16, 1, 0.3, 1],
               }}
               aria-label={`Open gallery image: ${item.caption}`}
-              className={`${item.spanClass} ${item.aspectClass} md:aspect-auto md:min-h-[300px] lg:min-h-[340px] group relative overflow-hidden bg-[#0a4147] border border-[#afa88c]/20 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]`}
+              className={`${item.spanClass} ${item.aspectClass} md:aspect-auto md:min-h-[300px] lg:min-h-[340px] group relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]`}
             >
               <img
                 src={item.src}
@@ -87,7 +86,7 @@ export function GallerySection() {
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#063138]/90 via-[#063138]/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-300" />
+              <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#063138]/90 via-[#063138]/35 to-transparent opacity-90 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4">
                 <div>
                   <p className="text-xs text-[#afa88c] mb-1">{item.category}</p>
@@ -95,7 +94,7 @@ export function GallerySection() {
                     {item.caption}
                   </p>
                 </div>
-                <span className="w-9 h-9 border border-[#afa88c]/40 bg-[#063138]/60 text-[#f8f6ef] inline-flex items-center justify-center shrink-0 opacity-80 group-hover:opacity-100 group-hover:border-[#afa88c] transition-all">
+                <span className="w-9 h-9 border border-[#afa88c]/40 bg-[#063138]/75 text-[#f8f6ef] inline-flex items-center justify-center shrink-0 opacity-85 group-hover:opacity-100 group-hover:border-[#afa88c] transition-all">
                   <Expand className="w-4 h-4" />
                 </span>
               </div>
@@ -116,7 +115,7 @@ export function GallerySection() {
             exit={{opacity: 0}}
             transition={{duration: 0.2}}
             onClick={handleClose}
-            className="fixed inset-0 z-50 bg-[#042429]/95 backdrop-blur-md flex flex-col justify-between p-4 sm:p-8"
+            className="fixed inset-0 z-50 bg-[#063138]/95 backdrop-blur-sm flex flex-col justify-between p-4 sm:p-8"
           >
             {/* Lightbox Top Bar */}
             <div

@@ -23,7 +23,7 @@ export function Footer({contactInfo}: FooterProps) {
   };
 
   return (
-    <footer className="bg-[#042429] border-t border-[#afa88c]/20 text-[#c5c2b2]">
+    <footer className="bg-[#063138] border-t border-[#afa88c]/25 text-[#c5c2b2]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10 py-16 lg:py-20">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-10 pb-14 border-b border-[#afa88c]/15">
           {/* Brand Column */}

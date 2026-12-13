@@ -26,14 +26,14 @@ export function HospitalitySection() {
   return (
     <section
       id="hospitality"
-      className="py-24 lg:py-32 bg-[#0a4147] border-y border-[#afa88c]/15"
+      className="py-24 lg:py-32 bg-[#063138] border-y border-[#afa88c]/15"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         <motion.div
-          initial={{opacity: 0, y: 20}}
+          initial={{opacity: 1, y: 12}}
           whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, margin: '-80px'}}
-          transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+          viewport={{once: true, amount: 0.05}}
+          transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="max-w-2xl mb-14"
         >
           <p className="text-sm tracking-wide text-[#afa88c] mb-3">
@@ -45,20 +45,19 @@ export function HospitalitySection() {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {HOSPITALITY_PILLARS.map((pillar, idx) => {
+          {HOSPITALITY_PILLARS.map((pillar) => {
             const Icon = pillar.icon;
             return (
               <motion.article
                 key={pillar.title}
-                initial={{opacity: 0, y: 20}}
+                initial={{opacity: 1, y: 12}}
                 whileInView={{opacity: 1, y: 0}}
-                viewport={{once: true, margin: '-60px'}}
+                viewport={{once: true, amount: 0.05}}
                 transition={{
-                  duration: 0.55,
-                  delay: idx * 0.08,
+                  duration: 0.5,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="bg-[#063138] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between transition-colors duration-200 hover:border-[#afa88c]/50"
+                className="bg-[#0a4147] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between transition-colors duration-200 hover:border-[#afa88c]/55"
               >
                 <div>
                   <div className="w-12 h-12 border border-[#afa88c]/35 flex items-center justify-center text-[#afa88c] mb-7">

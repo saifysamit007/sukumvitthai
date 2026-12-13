@@ -27,19 +27,19 @@ export function PhilosophySection() {
   return (
     <section
       id="philosophy"
-      className="py-24 lg:py-32 bg-[#063138] border-t border-[#afa88c]/15"
+      className="py-24 lg:py-32 bg-[#0a4147] border-t border-[#afa88c]/15"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           {/* Left Column: Editorial Image */}
           <motion.div
-            initial={{opacity: 0, y: 24}}
+            initial={{opacity: 1, y: 12}}
             whileInView={{opacity: 1, y: 0}}
-            viewport={{once: true, margin: '-80px'}}
-            transition={{duration: 0.65, ease: [0.16, 1, 0.3, 1]}}
+            viewport={{once: true, amount: 0.05}}
+            transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-6 flex"
           >
-            <div className="relative w-full overflow-hidden bg-[#0a4147] border border-[#afa88c]/20">
+            <div className="relative w-full overflow-hidden bg-[#063138] border border-[#afa88c]/20">
               <img
                 src={RESTAURANT_IMAGES.tomYum}
                 alt="Steaming bowl of authentic Thai Tom Yum soup garnished with lemongrass and fresh herbs"
@@ -47,7 +47,7 @@ export function PhilosophySection() {
                 loading="lazy"
                 className="w-full h-full min-h-[340px] lg:min-h-[540px] object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/90 via-[#063138]/40 to-transparent">
+              <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/85 via-[#063138]/25 to-transparent">
                 <p className="text-xs tracking-wide text-[#afa88c]">
                   Warm Aromatics · Handcrafted Bowls
                 </p>
@@ -57,10 +57,10 @@ export function PhilosophySection() {
 
           {/* Right Column: Philosophy Prose & 3 Core Values */}
           <motion.div
-            initial={{opacity: 0, y: 24}}
+            initial={{opacity: 1, y: 12}}
             whileInView={{opacity: 1, y: 0}}
-            viewport={{once: true, margin: '-80px'}}
-            transition={{duration: 0.65, delay: 0.1, ease: [0.16, 1, 0.3, 1]}}
+            viewport={{once: true, amount: 0.05}}
+            transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-6 flex flex-col justify-center"
           >
             <div className="flex items-center gap-4 mb-4">

@@ -50,11 +50,11 @@ function MenuCard({item}: {item: MenuItem}) {
   return (
     <motion.article
       layout
-      initial={{opacity: 0, y: 18}}
+      initial={{opacity: 1, y: 8}}
       animate={{opacity: 1, y: 0}}
-      exit={{opacity: 0, y: 12}}
-      transition={{duration: 0.3, ease: [0.16, 1, 0.3, 1]}}
-      className="group bg-[#0a4147] border border-[#afa88c]/20 flex flex-col overflow-hidden transition-colors duration-200 hover:border-[#afa88c]/50"
+      exit={{opacity: 0, y: 8}}
+      transition={{duration: 0.25, ease: [0.16, 1, 0.3, 1]}}
+      className="group bg-[#0a4147] border border-[#afa88c]/20 flex flex-col overflow-hidden transition-colors duration-200 hover:border-[#afa88c]/55"
     >
       {item.image && !imgError ? (
         <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#063138]">
@@ -66,7 +66,6 @@ function MenuCard({item}: {item: MenuItem}) {
             onError={() => setImgError(true)}
             className={`w-full h-full object-cover ${item.imageFocus ?? 'object-center'} transition-transform duration-700 group-hover:scale-[1.04]`}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#063138]/55 via-transparent to-transparent pointer-events-none" />
         </div>
       ) : (
         <MenuCardGraphic category={item.category} spiceNote={item.spiceNote} />
@@ -145,10 +144,10 @@ export function MenuSection() {
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Section Header */}
         <motion.div
-          initial={{opacity: 0, y: 20}}
+          initial={{opacity: 1, y: 12}}
           whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, margin: '-80px'}}
-          transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
+          viewport={{once: true, amount: 0.05}}
+          transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12"
         >
           <div className="max-w-2xl">
@@ -164,7 +163,7 @@ export function MenuSection() {
             </p>
           </div>
 
-          <p className="text-xs sm:text-sm text-[#c5c2b2]/85 max-w-sm lg:text-right leading-relaxed border-t lg:border-t-0 pt-4 lg:pt-0 border-[#afa88c]/15">
+          <p className="text-xs sm:text-sm text-[#c5c2b2]/90 max-w-sm lg:text-right leading-relaxed border-t lg:border-t-0 pt-4 lg:pt-0 border-[#afa88c]/15">
             Sample showcase: dish names, descriptions, and BDT prices shown
             below are editable sample placeholders awaiting the finalized menu.
           </p>
@@ -233,7 +232,7 @@ export function MenuSection() {
             animate={{opacity: 1}}
             exit={{opacity: 0}}
             transition={{duration: 0.2}}
-            className="fixed inset-0 z-50 bg-[#042429]/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-6"
+            className="fixed inset-0 z-50 bg-[#063138]/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
             onClick={() => setFullMenuOpen(false)}
           >
             <motion.div
