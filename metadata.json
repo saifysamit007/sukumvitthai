@@ -1,0 +1,6 @@
+{
+  "name": "Sukumvit Thai Restaurant",
+  "description": "Serving flavors that fly you straight to Thailand. Heartfelt, homemade Thai food and warm hospitality in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
