@@ -38,7 +38,7 @@ export function GallerySection() {
   const activeItem = activeIndex !== null ? GALLERY_ITEMS[activeIndex] : null;
 
   return (
-    <section id="gallery" className="py-24 lg:py-32 bg-[#0a4147]">
+    <section id="gallery" className="py-24 lg:py-32 bg-[#063138]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Header */}
         <motion.div

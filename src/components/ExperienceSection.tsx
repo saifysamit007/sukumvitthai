@@ -5,7 +5,7 @@ export function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="py-24 lg:py-32 bg-[#0a4147] border-t border-[#afa88c]/15 overflow-hidden"
+      className="py-24 lg:py-32 bg-[#063138] border-t border-[#afa88c]/15 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Editorial Heading */}

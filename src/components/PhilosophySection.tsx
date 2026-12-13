@@ -27,7 +27,7 @@ export function PhilosophySection() {
   return (
     <section
       id="philosophy"
-      className="py-24 lg:py-32 bg-[#0a4147] border-t border-[#afa88c]/15"
+      className="py-24 lg:py-32 bg-[#063138] border-t border-[#afa88c]/15"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
