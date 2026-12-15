@@ -12,7 +12,7 @@ export function BrandLogo({className = '', sizeClass = 'h-10 w-auto'}: BrandLogo
   if (hasError) {
     return (
       <div
-        className={`inline-flex items-center justify-center border border-[#afa88c]/50 bg-[#0a4147] text-[#afa88c] font-serif text-sm tracking-wider px-2.5 py-1.5 shrink-0 ${className}`}
+        className={`inline-flex items-center justify-center border border-[#cbd5e1]/50 bg-[#0a4147] text-[#cbd5e1] font-serif text-sm tracking-wider px-2.5 py-1.5 shrink-0 ${className}`}
         aria-label="Sukumvit Thai Restaurant emblem"
       >
         ST

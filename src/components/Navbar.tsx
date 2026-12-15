@@ -47,7 +47,7 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
         scrolled || mobileOpen
-          ? 'bg-[#063138] border-b border-[#afa88c]/25'
+          ? 'bg-[#063138] border-b border-[#cbd5e1]/25'
           : 'bg-gradient-to-b from-[#063138]/65 to-transparent border-b border-transparent'
       }`}
     >
@@ -59,7 +59,7 @@ export function Navbar() {
             e.preventDefault();
             handleLinkClick('#home');
           }}
-          className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c] rounded-sm"
+          className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1] rounded-sm"
         >
           <BrandLogo sizeClass="h-9 lg:h-11 w-auto" />
           <span className="font-serif text-base sm:text-lg lg:text-xl font-medium tracking-wide text-[#f8f6ef] whitespace-nowrap">
@@ -80,10 +80,10 @@ export function Navbar() {
                 e.preventDefault();
                 handleLinkClick(link.href);
               }}
-              className="group relative py-1 text-sm font-medium tracking-wide text-[#c5c2b2] hover:text-[#f8f6ef] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+              className="group relative py-1 text-sm font-medium tracking-wide text-[#94a3b8] hover:text-[#f8f6ef] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]"
             >
               {link.label}
-              <span className="absolute inset-x-0 -bottom-0.5 h-px bg-[#afa88c] scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
+              <span className="absolute inset-x-0 -bottom-0.5 h-px bg-[#cbd5e1] scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
             </a>
           ))}
         </nav>
@@ -96,7 +96,7 @@ export function Navbar() {
               e.preventDefault();
               handleLinkClick('#menu');
             }}
-            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium tracking-wide bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
+            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium tracking-wide bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
           >
             Explore Menu
           </a>
@@ -106,7 +106,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 text-[#f8f6ef] hover:text-[#afa88c] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+            className="md:hidden inline-flex items-center justify-center w-11 h-11 text-[#f8f6ef] hover:text-[#cbd5e1] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]"
           >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -122,7 +122,7 @@ export function Navbar() {
             animate={{opacity: 1, y: 0}}
             exit={{opacity: 0, y: -12}}
             transition={{duration: 0.2, ease: [0.16, 1, 0.3, 1]}}
-            className="md:hidden bg-[#063138] border-t border-[#afa88c]/20 px-6 py-6 flex flex-col gap-2"
+            className="md:hidden bg-[#063138] border-t border-[#cbd5e1]/20 px-6 py-6 flex flex-col gap-2"
           >
             {NAV_LINKS.map((link) => (
               <a
@@ -132,7 +132,7 @@ export function Navbar() {
                   e.preventDefault();
                   handleLinkClick(link.href);
                 }}
-                className="py-3 text-base font-medium text-[#f8f6ef] hover:text-[#afa88c] border-b border-[#afa88c]/10 transition-colors"
+                className="py-3 text-base font-medium text-[#f8f6ef] hover:text-[#cbd5e1] border-b border-[#cbd5e1]/10 transition-colors"
               >
                 {link.label}
               </a>
@@ -143,7 +143,7 @@ export function Navbar() {
                 e.preventDefault();
                 handleLinkClick('#menu');
               }}
-              className="mt-4 inline-flex items-center justify-center px-6 py-3.5 text-sm font-medium tracking-wide bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors"
+              className="mt-4 inline-flex items-center justify-center px-6 py-3.5 text-sm font-medium tracking-wide bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors"
             >
               Explore Menu
             </a>

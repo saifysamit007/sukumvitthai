@@ -26,7 +26,7 @@ export function HospitalitySection() {
   return (
     <section
       id="hospitality"
-      className="py-24 lg:py-32 bg-[#063138] border-y border-[#afa88c]/15"
+      className="py-24 lg:py-32 bg-[#063138] border-y border-[#cbd5e1]/15"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         <motion.div
@@ -36,7 +36,7 @@ export function HospitalitySection() {
           transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="max-w-2xl mb-14"
         >
-          <p className="text-sm tracking-wide text-[#afa88c] mb-3">
+          <p className="text-sm tracking-wide text-[#cbd5e1] mb-3">
             Thai Hospitality
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef]">
@@ -57,16 +57,16 @@ export function HospitalitySection() {
                   duration: 0.5,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="bg-[#0a4147] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between transition-colors duration-200 hover:border-[#afa88c]/55"
+                className="bg-[#0a4147] border border-[#cbd5e1]/20 p-8 sm:p-10 flex flex-col justify-between transition-colors duration-200 hover:border-[#cbd5e1]/55"
               >
                 <div>
-                  <div className="w-12 h-12 border border-[#afa88c]/35 flex items-center justify-center text-[#afa88c] mb-7">
+                  <div className="w-12 h-12 border border-[#cbd5e1]/35 flex items-center justify-center text-[#cbd5e1] mb-7">
                     <Icon className="w-5 h-5" strokeWidth={1.6} />
                   </div>
                   <h3 className="font-serif text-2xl font-medium text-[#f8f6ef] mb-3">
                     {pillar.title}
                   </h3>
-                  <p className="text-base text-[#c5c2b2] leading-relaxed">
+                  <p className="text-base text-[#94a3b8] leading-relaxed">
                     {pillar.description}
                   </p>
                 </div>

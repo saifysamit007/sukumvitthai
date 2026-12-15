@@ -92,13 +92,13 @@ export function ContactSection({
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
           <div className="max-w-2xl">
-            <p className="text-sm tracking-wide text-[#afa88c] mb-3">
+            <p className="text-sm tracking-wide text-[#cbd5e1] mb-3">
               Visit &amp; Connect
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef] mb-4">
               Come Experience Sukumvit
             </h2>
-            <p className="text-base sm:text-lg text-[#c5c2b2] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#94a3b8] leading-relaxed">
               We’d love to welcome you. Come hungry, leave happy.
             </p>
           </div>
@@ -106,9 +106,9 @@ export function ContactSection({
           <button
             type="button"
             onClick={isEditing ? () => setIsEditing(false) : handleOpenEditor}
-            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm border border-[#afa88c]/40 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap self-start md:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm border border-[#cbd5e1]/40 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#063138] transition-colors whitespace-nowrap self-start md:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]"
           >
-            <Edit3 className="w-4 h-4 text-[#afa88c]" />
+            <Edit3 className="w-4 h-4 text-[#cbd5e1]" />
             <span>{isEditing ? 'Close Editor' : 'Edit Details'}</span>
           </button>
         </motion.div>
@@ -116,13 +116,13 @@ export function ContactSection({
         {notice && (
           <div
             role="status"
-            className="mb-8 px-5 py-3.5 bg-[#063138] border border-[#afa88c]/35 text-sm text-[#f8f6ef] flex items-center justify-between gap-4"
+            className="mb-8 px-5 py-3.5 bg-[#063138] border border-[#cbd5e1]/35 text-sm text-[#f8f6ef] flex items-center justify-between gap-4"
           >
             <span>{notice}</span>
             <button
               type="button"
               onClick={() => setNotice(null)}
-              className="text-xs text-[#afa88c] hover:text-[#f8f6ef] cursor-pointer"
+              className="text-xs text-[#cbd5e1] hover:text-[#f8f6ef] cursor-pointer"
             >
               Dismiss
             </button>
@@ -131,17 +131,17 @@ export function ContactSection({
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
           {/* Left Column: Contact Details or Inline Editor */}
-          <div className="lg:col-span-6 bg-[#063138] border border-[#afa88c]/20 p-8 sm:p-10 flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-[#063138] border border-[#cbd5e1]/20 p-8 sm:p-10 flex flex-col justify-between">
             {isEditing ? (
               <form onSubmit={handleSave} className="space-y-5">
-                <div className="flex items-center justify-between border-b border-[#afa88c]/20 pb-4">
+                <div className="flex items-center justify-between border-b border-[#cbd5e1]/20 pb-4">
                   <h3 className="font-serif text-2xl text-[#f8f6ef]">
                     Update Restaurant Information
                   </h3>
                   <button
                     type="button"
                     onClick={handleReset}
-                    className="inline-flex items-center gap-1.5 text-xs text-[#c5c2b2] hover:text-[#f8f6ef] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-xs text-[#94a3b8] hover:text-[#f8f6ef] cursor-pointer"
                   >
                     <RotateCcw className="w-3.5 h-3.5" />
                     <span>Reset Placeholders</span>
@@ -151,7 +151,7 @@ export function ContactSection({
                 <div>
                   <label
                     htmlFor="contact-address"
-                    className="block text-xs text-[#afa88c] mb-1.5"
+                    className="block text-xs text-[#cbd5e1] mb-1.5"
                   >
                     Restaurant Address
                   </label>
@@ -162,7 +162,7 @@ export function ContactSection({
                     onChange={(e) =>
                       setDraft({...draft, address: e.target.value})
                     }
-                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#afa88c]"
+                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#cbd5e1]"
                   />
                 </div>
 
@@ -170,7 +170,7 @@ export function ContactSection({
                   <div>
                     <label
                       htmlFor="contact-phone"
-                      className="block text-xs text-[#afa88c] mb-1.5"
+                      className="block text-xs text-[#cbd5e1] mb-1.5"
                     >
                       Contact Phone Number
                     </label>
@@ -181,13 +181,13 @@ export function ContactSection({
                       onChange={(e) =>
                         setDraft({...draft, phone: e.target.value})
                       }
-                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#afa88c]"
+                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#cbd5e1]"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="block text-xs text-[#afa88c] mb-1.5"
+                      className="block text-xs text-[#cbd5e1] mb-1.5"
                     >
                       Email Address
                     </label>
@@ -198,7 +198,7 @@ export function ContactSection({
                       onChange={(e) =>
                         setDraft({...draft, email: e.target.value})
                       }
-                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#afa88c]"
+                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#cbd5e1]"
                     />
                   </div>
                 </div>
@@ -206,7 +206,7 @@ export function ContactSection({
                 <div>
                   <label
                     htmlFor="contact-hours"
-                    className="block text-xs text-[#afa88c] mb-1.5"
+                    className="block text-xs text-[#cbd5e1] mb-1.5"
                   >
                     Opening Hours
                   </label>
@@ -217,14 +217,14 @@ export function ContactSection({
                     onChange={(e) =>
                       setDraft({...draft, openingHours: e.target.value})
                     }
-                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#afa88c]"
+                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#cbd5e1]"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="contact-maps"
-                    className="block text-xs text-[#afa88c] mb-1.5"
+                    className="block text-xs text-[#cbd5e1] mb-1.5"
                   >
                     Google Maps URL
                   </label>
@@ -236,7 +236,7 @@ export function ContactSection({
                     onChange={(e) =>
                       setDraft({...draft, googleMapsUrl: e.target.value})
                     }
-                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] placeholder:text-[#c5c2b2]/45 focus:outline-none focus:border-[#afa88c]"
+                    className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] placeholder:text-[#94a3b8]/45 focus:outline-none focus:border-[#cbd5e1]"
                   />
                 </div>
 
@@ -244,7 +244,7 @@ export function ContactSection({
                   <div>
                     <label
                       htmlFor="contact-ig-handle"
-                      className="block text-xs text-[#afa88c] mb-1.5"
+                      className="block text-xs text-[#cbd5e1] mb-1.5"
                     >
                       Instagram Handle
                     </label>
@@ -255,13 +255,13 @@ export function ContactSection({
                       onChange={(e) =>
                         setDraft({...draft, instagramHandle: e.target.value})
                       }
-                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#afa88c]"
+                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] focus:outline-none focus:border-[#cbd5e1]"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-ig-url"
-                      className="block text-xs text-[#afa88c] mb-1.5"
+                      className="block text-xs text-[#cbd5e1] mb-1.5"
                     >
                       Instagram Profile URL
                     </label>
@@ -273,7 +273,7 @@ export function ContactSection({
                       onChange={(e) =>
                         setDraft({...draft, instagramUrl: e.target.value})
                       }
-                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#afa88c]/30 text-sm text-[#f8f6ef] placeholder:text-[#c5c2b2]/45 focus:outline-none focus:border-[#afa88c]"
+                      className="w-full px-3.5 py-2.5 bg-[#063138] border border-[#cbd5e1]/30 text-sm text-[#f8f6ef] placeholder:text-[#94a3b8]/45 focus:outline-none focus:border-[#cbd5e1]"
                     />
                   </div>
                 </div>
@@ -281,14 +281,14 @@ export function ContactSection({
                 <div className="pt-2 flex items-center gap-3">
                   <button
                     type="submit"
-                    className="px-6 py-3 text-sm font-medium bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors cursor-pointer"
+                    className="px-6 py-3 text-sm font-medium bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors cursor-pointer"
                   >
                     Save Details
                   </button>
                   <button
                     type="button"
                     onClick={() => setIsEditing(false)}
-                    className="px-5 py-3 text-sm border border-[#afa88c]/35 text-[#f8f6ef] hover:border-[#afa88c] transition-colors cursor-pointer"
+                    className="px-5 py-3 text-sm border border-[#cbd5e1]/35 text-[#f8f6ef] hover:border-[#cbd5e1] transition-colors cursor-pointer"
                   >
                     Cancel
                   </button>
@@ -296,11 +296,11 @@ export function ContactSection({
               </form>
             ) : (
               <>
-                <div className="divide-y divide-[#afa88c]/15">
+                <div className="divide-y divide-[#cbd5e1]/15">
                   <div className="pb-5 flex items-start gap-4">
-                    <MapPin className="w-5 h-5 text-[#afa88c] mt-0.5 shrink-0" />
+                    <MapPin className="w-5 h-5 text-[#cbd5e1] mt-0.5 shrink-0" />
                     <div>
-                      <p className="text-xs text-[#afa88c] mb-1">Address</p>
+                      <p className="text-xs text-[#cbd5e1] mb-1">Address</p>
                       <p className="text-base text-[#f8f6ef] leading-relaxed">
                         {contactInfo.address}
                       </p>
@@ -308,13 +308,13 @@ export function ContactSection({
                   </div>
 
                   <div className="py-5 flex items-start gap-4">
-                    <Phone className="w-5 h-5 text-[#afa88c] mt-0.5 shrink-0" />
+                    <Phone className="w-5 h-5 text-[#cbd5e1] mt-0.5 shrink-0" />
                     <div>
-                      <p className="text-xs text-[#afa88c] mb-1">Phone</p>
+                      <p className="text-xs text-[#cbd5e1] mb-1">Phone</p>
                       {hasValidPhone ? (
                         <a
                           href={formatTelHref(contactInfo.phone)}
-                          className="text-base text-[#f8f6ef] hover:text-[#afa88c] transition-colors tabular-nums"
+                          className="text-base text-[#f8f6ef] hover:text-[#cbd5e1] transition-colors tabular-nums"
                         >
                           {contactInfo.phone}
                         </a>
@@ -327,13 +327,13 @@ export function ContactSection({
                   </div>
 
                   <div className="py-5 flex items-start gap-4">
-                    <Mail className="w-5 h-5 text-[#afa88c] mt-0.5 shrink-0" />
+                    <Mail className="w-5 h-5 text-[#cbd5e1] mt-0.5 shrink-0" />
                     <div>
-                      <p className="text-xs text-[#afa88c] mb-1">Email</p>
+                      <p className="text-xs text-[#cbd5e1] mb-1">Email</p>
                       {hasValidEmail ? (
                         <a
                           href={`mailto:${contactInfo.email}`}
-                          className="text-base text-[#f8f6ef] hover:text-[#afa88c] transition-colors"
+                          className="text-base text-[#f8f6ef] hover:text-[#cbd5e1] transition-colors"
                         >
                           {contactInfo.email}
                         </a>
@@ -346,9 +346,9 @@ export function ContactSection({
                   </div>
 
                   <div className="py-5 flex items-start gap-4">
-                    <Clock className="w-5 h-5 text-[#afa88c] mt-0.5 shrink-0" />
+                    <Clock className="w-5 h-5 text-[#cbd5e1] mt-0.5 shrink-0" />
                     <div>
-                      <p className="text-xs text-[#afa88c] mb-1">
+                      <p className="text-xs text-[#cbd5e1] mb-1">
                         Opening Hours
                       </p>
                       <p className="text-base text-[#f8f6ef] tabular-nums">
@@ -358,15 +358,15 @@ export function ContactSection({
                   </div>
 
                   <div className="pt-5 flex items-start gap-4">
-                    <Instagram className="w-5 h-5 text-[#afa88c] mt-0.5 shrink-0" />
+                    <Instagram className="w-5 h-5 text-[#cbd5e1] mt-0.5 shrink-0" />
                     <div>
-                      <p className="text-xs text-[#afa88c] mb-1">Instagram</p>
+                      <p className="text-xs text-[#cbd5e1] mb-1">Instagram</p>
                       {hasValidInstagram ? (
                         <a
                           href={contactInfo.instagramUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-base text-[#f8f6ef] hover:text-[#afa88c] transition-colors"
+                          className="text-base text-[#f8f6ef] hover:text-[#cbd5e1] transition-colors"
                         >
                           {contactInfo.instagramHandle}
                         </a>
@@ -380,13 +380,13 @@ export function ContactSection({
                 </div>
 
                 {/* Action Buttons */}
-                <div className="pt-8 mt-6 border-t border-[#afa88c]/20 flex flex-wrap gap-3">
+                <div className="pt-8 mt-6 border-t border-[#cbd5e1]/20 flex flex-wrap gap-3">
                   {hasValidMaps ? (
                     <a
                       href={contactInfo.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors whitespace-nowrap"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors whitespace-nowrap"
                     >
                       <Navigation className="w-4 h-4" />
                       <span>Get Directions</span>
@@ -397,7 +397,7 @@ export function ContactSection({
                       onClick={() =>
                         handlePlaceholderAction('Google Maps location')
                       }
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors whitespace-nowrap cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors whitespace-nowrap cursor-pointer"
                     >
                       <Navigation className="w-4 h-4" />
                       <span>Get Directions</span>
@@ -407,9 +407,9 @@ export function ContactSection({
                   {hasValidPhone ? (
                     <a
                       href={formatTelHref(contactInfo.phone)}
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#afa88c]/55 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#cbd5e1]/55 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#063138] transition-colors whitespace-nowrap"
                     >
-                      <Phone className="w-4 h-4 text-[#afa88c]" />
+                      <Phone className="w-4 h-4 text-[#cbd5e1]" />
                       <span>Call Now</span>
                     </a>
                   ) : (
@@ -418,9 +418,9 @@ export function ContactSection({
                       onClick={() =>
                         handlePlaceholderAction('Contact phone number')
                       }
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#afa88c]/55 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#cbd5e1]/55 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#063138] transition-colors whitespace-nowrap cursor-pointer"
                     >
-                      <Phone className="w-4 h-4 text-[#afa88c]" />
+                      <Phone className="w-4 h-4 text-[#cbd5e1]" />
                       <span>Call Now</span>
                     </button>
                   )}
@@ -430,18 +430,18 @@ export function ContactSection({
                       href={contactInfo.instagramUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#afa88c]/55 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#cbd5e1]/55 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#063138] transition-colors whitespace-nowrap"
                     >
-                      <Instagram className="w-4 h-4 text-[#afa88c]" />
+                      <Instagram className="w-4 h-4 text-[#cbd5e1]" />
                       <span>Instagram</span>
                     </a>
                   ) : (
                     <button
                       type="button"
                       onClick={() => handlePlaceholderAction('Instagram URL')}
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#afa88c]/55 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#063138] transition-colors whitespace-nowrap cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium border border-[#cbd5e1]/55 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#063138] transition-colors whitespace-nowrap cursor-pointer"
                     >
-                      <Instagram className="w-4 h-4 text-[#afa88c]" />
+                      <Instagram className="w-4 h-4 text-[#cbd5e1]" />
                       <span>Instagram</span>
                     </button>
                   )}
@@ -451,7 +451,7 @@ export function ContactSection({
           </div>
 
           {/* Right Column: Google Maps Location Frame */}
-          <div className="lg:col-span-6 bg-[#063138] border border-[#afa88c]/20 flex flex-col overflow-hidden min-h-[380px]">
+          <div className="lg:col-span-6 bg-[#063138] border border-[#cbd5e1]/20 flex flex-col overflow-hidden min-h-[380px]">
             {!isPlaceholderValue(contactInfo.address) ? (
               <div className="flex-1 flex flex-col">
                 <iframe
@@ -461,8 +461,8 @@ export function ContactSection({
                   referrerPolicy="no-referrer-when-downgrade"
                   className="w-full flex-1 min-h-[340px] border-0 grayscale-[20%] contrast-[1.05]"
                 />
-                <div className="px-6 py-4 bg-[#063138] border-t border-[#afa88c]/20 flex items-center justify-between gap-4">
-                  <span className="text-sm text-[#c5c2b2] truncate">
+                <div className="px-6 py-4 bg-[#063138] border-t border-[#cbd5e1]/20 flex items-center justify-between gap-4">
+                  <span className="text-sm text-[#94a3b8] truncate">
                     {contactInfo.address}
                   </span>
                   {hasValidMaps && (
@@ -470,7 +470,7 @@ export function ContactSection({
                       href={contactInfo.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs text-[#afa88c] hover:text-[#f8f6ef] whitespace-nowrap shrink-0"
+                      className="text-xs text-[#cbd5e1] hover:text-[#f8f6ef] whitespace-nowrap shrink-0"
                     >
                       Open in Maps
                     </a>
@@ -490,13 +490,13 @@ export function ContactSection({
                   }}
                 />
                 <div className="relative z-10 max-w-sm">
-                  <div className="w-14 h-14 mx-auto mb-5 border border-[#afa88c]/40 bg-[#0a4147] flex items-center justify-center text-[#afa88c]">
+                  <div className="w-14 h-14 mx-auto mb-5 border border-[#cbd5e1]/40 bg-[#0a4147] flex items-center justify-center text-[#cbd5e1]">
                     <MapPin className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif text-2xl text-[#f8f6ef] mb-2">
                     Google Maps Location Placeholder
                   </h3>
-                  <p className="text-sm text-[#c5c2b2] leading-relaxed mb-6">
+                  <p className="text-sm text-[#94a3b8] leading-relaxed mb-6">
                     Enter the restaurant’s street address or Google Maps link
                     using “Edit Details” to display the live interactive map
                     location in Bangladesh.
@@ -504,7 +504,7 @@ export function ContactSection({
                   <button
                     type="button"
                     onClick={handleOpenEditor}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium border border-[#afa88c] text-[#f8f6ef] hover:bg-[#afa88c] hover:text-[#063138] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium border border-[#cbd5e1] text-[#f8f6ef] hover:bg-[#cbd5e1] hover:text-[#063138] transition-colors cursor-pointer"
                   >
                     <Edit3 className="w-4 h-4" />
                     <span>Add Restaurant Location</span>

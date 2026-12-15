@@ -27,7 +27,7 @@ export function PhilosophySection() {
   return (
     <section
       id="philosophy"
-      className="py-24 lg:py-32 bg-[#063138] border-t border-[#afa88c]/15"
+      className="py-24 lg:py-32 bg-[#063138] border-t border-[#cbd5e1]/15"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
@@ -39,7 +39,7 @@ export function PhilosophySection() {
             transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-6 flex"
           >
-            <div className="relative w-full overflow-hidden bg-[#063138] border border-[#afa88c]/20">
+            <div className="relative w-full overflow-hidden bg-[#063138] border border-[#cbd5e1]/20">
               <img
                 src={RESTAURANT_IMAGES.tomYum}
                 alt="Steaming bowl of authentic Thai Tom Yum soup garnished with lemongrass and fresh herbs"
@@ -48,7 +48,7 @@ export function PhilosophySection() {
                 className="w-full h-full min-h-[340px] lg:min-h-[540px] object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
               <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#063138]/85 via-[#063138]/25 to-transparent">
-                <p className="text-xs tracking-wide text-[#afa88c]">
+                <p className="text-xs tracking-wide text-[#cbd5e1]">
                   Warm Aromatics · Handcrafted Bowls
                 </p>
               </div>
@@ -64,18 +64,18 @@ export function PhilosophySection() {
             className="lg:col-span-6 flex flex-col justify-center"
           >
             <div className="flex items-center gap-4 mb-4">
-              <span className="font-serif text-xl text-[#afa88c]/85" lang="th">
+              <span className="font-serif text-xl text-[#cbd5e1]/85" lang="th">
                 {BRAND_INFO.thaiScript}
               </span>
-              <span className="h-px w-10 bg-[#afa88c]/40" aria-hidden="true" />
-              <span className="text-sm text-[#c5c2b2]">Our Philosophy</span>
+              <span className="h-px w-10 bg-[#cbd5e1]/40" aria-hidden="true" />
+              <span className="text-sm text-[#94a3b8]">Our Philosophy</span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef] leading-[1.15] mb-6">
               A Little Taste of Thailand
             </h2>
 
-            <p className="text-base sm:text-lg leading-relaxed text-[#c5c2b2] mb-10 max-w-xl">
+            <p className="text-base sm:text-lg leading-relaxed text-[#94a3b8] mb-10 max-w-xl">
               At Sukumvit, we believe food is more than just a meal. It’s a
               feeling, a memory, and a journey. Inspired by the vibrant streets
               and comforting kitchens of Thailand, we bring heartfelt homemade
@@ -84,18 +84,18 @@ export function PhilosophySection() {
 
             <ThaiHairlineDivider className="mb-8" />
 
-            <div className="divide-y divide-[#afa88c]/15">
+            <div className="divide-y divide-[#cbd5e1]/15">
               {PHILOSOPHY_VALUES.map((item) => (
                 <div key={item.title} className="py-5 first:pt-0 last:pb-0">
                   <div className="flex items-baseline gap-4">
-                    <span className="font-serif text-lg text-[#afa88c] tabular-nums shrink-0">
+                    <span className="font-serif text-lg text-[#cbd5e1] tabular-nums shrink-0">
                       {item.index}
                     </span>
                     <div>
                       <h3 className="font-serif text-xl font-medium text-[#f8f6ef] mb-1.5">
                         {item.title}
                       </h3>
-                      <p className="text-sm sm:text-base text-[#c5c2b2] leading-relaxed">
+                      <p className="text-sm sm:text-base text-[#94a3b8] leading-relaxed">
                         {item.detail}
                       </p>
                     </div>

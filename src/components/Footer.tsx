@@ -23,9 +23,9 @@ export function Footer({contactInfo}: FooterProps) {
   };
 
   return (
-    <footer className="bg-[#063138] border-t border-[#afa88c]/25 text-[#c5c2b2]">
+    <footer className="bg-[#063138] border-t border-[#cbd5e1]/25 text-[#94a3b8]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-10 pb-14 border-b border-[#afa88c]/15">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-10 pb-14 border-b border-[#cbd5e1]/15">
           {/* Brand Column */}
           <div className="md:col-span-5">
             <div className="flex items-center gap-3.5 mb-5">
@@ -34,12 +34,12 @@ export function Footer({contactInfo}: FooterProps) {
                 {BRAND_INFO.name}
               </span>
             </div>
-            <p className="text-sm sm:text-base text-[#c5c2b2] leading-relaxed max-w-md mb-5">
+            <p className="text-sm sm:text-base text-[#94a3b8] leading-relaxed max-w-md mb-5">
               Serving flavors that fly you straight to Thailand. Heartfelt,
               homemade Thai food in Bangladesh. A warm welcome &amp; comforting
               food awaits.
             </p>
-            <p className="font-serif italic text-base text-[#afa88c]">
+            <p className="font-serif italic text-base text-[#cbd5e1]">
               {BRAND_INFO.tagline}
             </p>
           </div>
@@ -83,7 +83,7 @@ export function Footer({contactInfo}: FooterProps) {
                   href={contactInfo.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-[#afa88c] hover:text-[#f8f6ef] transition-colors"
+                  className="inline-flex items-center gap-2 text-[#cbd5e1] hover:text-[#f8f6ef] transition-colors"
                 >
                   <Instagram className="w-4 h-4" />
                   <span>{contactInfo.instagramHandle}</span>
@@ -95,7 +95,7 @@ export function Footer({contactInfo}: FooterProps) {
                     e.preventDefault();
                     scrollTo('#contact');
                   }}
-                  className="inline-flex items-center gap-2 text-[#afa88c] hover:text-[#f8f6ef] transition-colors"
+                  className="inline-flex items-center gap-2 text-[#cbd5e1] hover:text-[#f8f6ef] transition-colors"
                 >
                   <Instagram className="w-4 h-4" />
                   <span>{contactInfo.instagramHandle}</span>
@@ -105,7 +105,7 @@ export function Footer({contactInfo}: FooterProps) {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#c5c2b2]/80">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#94a3b8]/80">
           <p>
             &copy; {new Date().getFullYear()} {BRAND_INFO.name}. All rights
             reserved.

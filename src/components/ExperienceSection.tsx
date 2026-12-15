@@ -5,7 +5,7 @@ export function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="py-24 lg:py-32 bg-[#063138] border-t border-[#afa88c]/15 overflow-hidden"
+      className="py-24 lg:py-32 bg-[#063138] border-t border-[#cbd5e1]/15 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
         {/* Editorial Heading */}
@@ -16,17 +16,17 @@ export function ExperienceSection() {
           transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
           className="max-w-3xl mb-14 lg:mb-18"
         >
-          <p className="text-sm tracking-wide text-[#afa88c] mb-3">
+          <p className="text-sm tracking-wide text-[#cbd5e1] mb-3">
             The Sukumvit Atmosphere
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef] leading-[1.12] mb-5">
             More Than a Meal.
             <br />
-            <span className="text-[#afa88c] italic font-normal">
+            <span className="text-[#cbd5e1] italic font-normal">
               It’s a Thai Experience.
             </span>
           </h2>
-          <p className="text-base sm:text-lg text-[#c5c2b2] leading-relaxed max-w-2xl">
+          <p className="text-base sm:text-lg text-[#94a3b8] leading-relaxed max-w-2xl">
             From the first aroma to the last bite, every visit is an invitation
             to experience the warmth and richness of Thai food culture.
           </p>
@@ -42,7 +42,7 @@ export function ExperienceSection() {
             transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="md:col-span-5 flex flex-col"
           >
-            <div className="relative flex-1 overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[3/4] md:aspect-auto md:min-h-[520px]">
+            <div className="relative flex-1 overflow-hidden bg-[#063138] border border-[#cbd5e1]/20 aspect-[3/4] md:aspect-auto md:min-h-[520px]">
               <img
                 src={RESTAURANT_IMAGES.ingredients}
                 alt="Fresh Thai lemongrass, galangal, makrut lime leaves, chilies, and granite mortar and pestle"
@@ -54,7 +54,7 @@ export function ExperienceSection() {
                 <p className="font-serif text-xl text-[#f8f6ef] mb-1">
                   Fresh Aromatics &amp; Herbs
                 </p>
-                <p className="text-sm text-[#c5c2b2]">
+                <p className="text-sm text-[#94a3b8]">
                   Lemongrass, galangal, makrut lime, and stone-pounded spice.
                 </p>
               </div>
@@ -69,7 +69,7 @@ export function ExperienceSection() {
                 whileInView={{opacity: 1, y: 0}}
                 viewport={{once: true, amount: 0.05}}
                 transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
-                className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
+                className="relative overflow-hidden bg-[#063138] border border-[#cbd5e1]/20 aspect-[4/3] sm:aspect-auto"
               >
                 <img
                   src={RESTAURANT_IMAGES.padThai}
@@ -79,7 +79,7 @@ export function ExperienceSection() {
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
                 <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/85 via-[#063138]/30 to-transparent">
-                  <p className="text-xs tracking-wide text-[#afa88c]">
+                  <p className="text-xs tracking-wide text-[#cbd5e1]">
                     Wok-Tossed Comfort
                   </p>
                 </div>
@@ -90,7 +90,7 @@ export function ExperienceSection() {
                 whileInView={{opacity: 1, y: 0}}
                 viewport={{once: true, amount: 0.05}}
                 transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
-                className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[4/3] sm:aspect-auto"
+                className="relative overflow-hidden bg-[#063138] border border-[#cbd5e1]/20 aspect-[4/3] sm:aspect-auto"
               >
                 <img
                   src={RESTAURANT_IMAGES.greenCurry}
@@ -100,7 +100,7 @@ export function ExperienceSection() {
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
                 <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#063138]/85 via-[#063138]/30 to-transparent">
-                  <p className="text-xs tracking-wide text-[#afa88c]">
+                  <p className="text-xs tracking-wide text-[#cbd5e1]">
                     Balanced Spice &amp; Coconut
                   </p>
                 </div>
@@ -112,7 +112,7 @@ export function ExperienceSection() {
               whileInView={{opacity: 1, y: 0}}
               viewport={{once: true, amount: 0.05}}
               transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
-              className="relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 aspect-[16/9]"
+              className="relative overflow-hidden bg-[#063138] border border-[#cbd5e1]/20 aspect-[16/9]"
             >
               <img
                 src={RESTAURANT_IMAGES.heroFeast}
@@ -126,7 +126,7 @@ export function ExperienceSection() {
                   <p className="font-serif text-lg sm:text-xl text-[#f8f6ef]">
                     Gathered Around the Table
                   </p>
-                  <p className="text-sm text-[#c5c2b2]">
+                  <p className="text-sm text-[#94a3b8]">
                     Designed for unhurried conversation and shared dishes.
                   </p>
                 </div>

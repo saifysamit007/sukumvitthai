@@ -15,18 +15,16 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
       id="home"
       className="relative min-h-[92vh] lg:min-h-screen flex items-center overflow-hidden bg-[#063138]"
     >
-      {/* Background Photography */}
-      <div className="absolute inset-0">
-        <img
-          src={RESTAURANT_IMAGES.heroFeast}
-          alt="Authentic Thai dishes including Pad Thai, Tom Yum soup, and Green Curry served on a warm teakwood table"
-          referrerPolicy="no-referrer"
-          className="h-full w-full object-cover object-center scale-[1.02]"
-        />
-        {/* Measured contrast scrims in deep Thai teal */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#063138]/88 via-[#063138]/55 to-[#063138]/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#063138]/90 via-transparent to-[#063138]/35" />
-      </div>
+      {/* Clean Cool Deep Teal Ambient Background (No Warm/Yellowish Tones) */}
+      <div className="absolute inset-0 bg-[#063138]" />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 opacity-30 pointer-events-none"
+        style={{
+          backgroundImage:
+            'radial-gradient(circle at 75% 25%, rgba(10, 65, 71, 0.8) 0%, transparent 60%), radial-gradient(circle at 25% 75%, rgba(4, 36, 41, 0.9) 0%, transparent 70%)',
+        }}
+      />
 
       {/* Hero Editorial Content */}
       <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-10 pt-28 pb-24 lg:py-32">
@@ -36,7 +34,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
             initial={{opacity: 1, y: 8}}
             animate={{opacity: 1, y: 0}}
             transition={{duration: 0.5, ease: [0.16, 1, 0.3, 1]}}
-            className="flex items-center gap-3 mb-6 text-sm tracking-wide text-[#afa88c]"
+            className="flex items-center gap-3 mb-6 text-sm tracking-wide text-[#cbd5e1]"
           >
             <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">
               <path d="M10 1L14 6L10 11L6 6L10 1Z" stroke="currentColor" strokeWidth="1" />
@@ -55,7 +53,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
           >
             The Taste of Thailand,
             <br />
-            <span className="text-[#afa88c] italic font-normal">
+            <span className="text-[#cbd5e1] italic font-normal">
               Right Here in Bangladesh.
             </span>
           </motion.h1>
@@ -79,7 +77,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
             <button
               type="button"
               onClick={() => scrollTo('#menu')}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-medium bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-medium bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
             >
               <span>Explore Our Menu</span>
               <ArrowRight className="w-4 h-4" />
@@ -88,7 +86,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
             <button
               type="button"
               onClick={() => scrollTo('#story')}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-medium border border-[#afa88c]/55 text-[#f8f6ef] hover:border-[#afa88c] hover:bg-[#0a4147]/70 transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 text-sm sm:text-base font-medium border border-[#cbd5e1]/55 text-[#f8f6ef] hover:border-[#cbd5e1] hover:bg-[#0a4147]/70 transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]"
             >
               <span>Discover Our Story</span>
             </button>
@@ -107,7 +105,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
         animate={{opacity: 1}}
         transition={{delay: 0.5, duration: 0.6}}
         aria-label="Scroll to philosophy section"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-xs tracking-widest text-[#c5c2b2] hover:text-[#f8f6ef] transition-colors"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-xs tracking-widest text-[#94a3b8] hover:text-[#f8f6ef] transition-colors"
       >
         <span>Scroll</span>
         <motion.span
@@ -118,7 +116,7 @@ export function HeroSection({prefersReduced = false}: {prefersReduced?: boolean}
               : {duration: 2.2, repeat: Infinity, ease: 'easeInOut'}
           }
         >
-          <ArrowDown className="w-4 h-4 text-[#afa88c]" />
+          <ArrowDown className="w-4 h-4 text-[#cbd5e1]" />
         </motion.span>
       </motion.a>
     </section>

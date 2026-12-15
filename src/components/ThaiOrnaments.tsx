@@ -1,13 +1,13 @@
 export function ThaiHairlineDivider({className = ''}: {className?: string}) {
   return (
     <div className={`flex items-center gap-4 ${className}`} aria-hidden="true">
-      <span className="h-px flex-1 bg-[#afa88c]/25" />
+      <span className="h-px flex-1 bg-[#cbd5e1]/25" />
       <svg
         width="28"
         height="16"
         viewBox="0 0 28 16"
         fill="none"
-        className="text-[#afa88c]/70 shrink-0"
+        className="text-[#cbd5e1]/70 shrink-0"
       >
         <path
           d="M14 1L18.5 8L14 15L9.5 8L14 1Z"
@@ -20,7 +20,7 @@ export function ThaiHairlineDivider({className = ''}: {className?: string}) {
           strokeWidth="1"
         />
       </svg>
-      <span className="h-px flex-1 bg-[#afa88c]/25" />
+      <span className="h-px flex-1 bg-[#cbd5e1]/25" />
     </div>
   );
 }
@@ -44,11 +44,11 @@ export function ThaiLatticePattern({className = ''}: {className?: string}) {
         >
           <path
             d="M18 0L36 18L18 36L0 18L18 0Z"
-            stroke="#afa88c"
+            stroke="#cbd5e1"
             strokeOpacity="0.18"
             strokeWidth="0.75"
           />
-          <circle cx="18" cy="18" r="2.5" stroke="#afa88c" strokeOpacity="0.22" strokeWidth="0.75" />
+          <circle cx="18" cy="18" r="2.5" stroke="#cbd5e1" strokeOpacity="0.22" strokeWidth="0.75" />
         </pattern>
       </defs>
       <rect width="180" height="180" fill="url(#thai-lattice)" />

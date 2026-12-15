@@ -10,12 +10,12 @@ import {
 
 function MenuCardGraphic({category, spiceNote}: {category: MenuCategory; spiceNote?: string}) {
   return (
-    <div className="relative w-full aspect-[4/3] bg-[#063138] border-b border-[#afa88c]/15 flex flex-col items-center justify-center p-6 overflow-hidden">
+    <div className="relative w-full aspect-[4/3] bg-[#063138] border-b border-[#cbd5e1]/15 flex flex-col items-center justify-center p-6 overflow-hidden">
       <svg
         aria-hidden="true"
         viewBox="0 0 120 80"
         fill="none"
-        className="w-24 h-16 text-[#afa88c]/45 mb-3 transition-transform duration-500 group-hover:scale-105"
+        className="w-24 h-16 text-[#cbd5e1]/45 mb-3 transition-transform duration-500 group-hover:scale-105"
       >
         <path
           d="M60 12C48 26 42 38 60 56C78 38 72 26 60 12Z"
@@ -38,7 +38,7 @@ function MenuCardGraphic({category, spiceNote}: {category: MenuCategory; spiceNo
         {category}
       </span>
       {spiceNote && (
-        <span className="text-xs text-[#c5c2b2]/80 mt-1">{spiceNote}</span>
+        <span className="text-xs text-[#94a3b8]/80 mt-1">{spiceNote}</span>
       )}
     </div>
   );
@@ -54,7 +54,7 @@ function MenuCard({item}: {item: MenuItem}) {
       animate={{opacity: 1, y: 0}}
       exit={{opacity: 0, y: 8}}
       transition={{duration: 0.25, ease: [0.16, 1, 0.3, 1]}}
-      className="group bg-[#0a4147] border border-[#afa88c]/20 flex flex-col overflow-hidden transition-colors duration-200 hover:border-[#afa88c]/55"
+      className="group bg-[#0a4147] border border-[#cbd5e1]/20 flex flex-col overflow-hidden transition-colors duration-200 hover:border-[#cbd5e1]/55"
     >
       {item.image && !imgError ? (
         <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#063138]">
@@ -74,14 +74,14 @@ function MenuCard({item}: {item: MenuItem}) {
       <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-5">
         <div>
           {/* Unboxed quiet metadata line */}
-          <div className="flex flex-wrap items-center gap-2 text-xs text-[#c5c2b2] mb-2.5">
+          <div className="flex flex-wrap items-center gap-2 text-xs text-[#94a3b8] mb-2.5">
             <span>{item.category}</span>
             <span aria-hidden="true">·</span>
             <span>Editable Sample</span>
             {item.highlight && (
               <>
                 <span aria-hidden="true">·</span>
-                <span className="text-[#afa88c]">{item.highlight}</span>
+                <span className="text-[#cbd5e1]">{item.highlight}</span>
               </>
             )}
           </div>
@@ -90,18 +90,18 @@ function MenuCard({item}: {item: MenuItem}) {
             <h3 className="font-serif text-xl sm:text-2xl font-medium text-[#f8f6ef] leading-snug">
               {item.name}
             </h3>
-            <span className="font-serif text-lg sm:text-xl text-[#afa88c] tabular-nums whitespace-nowrap shrink-0">
+            <span className="font-serif text-lg sm:text-xl text-[#cbd5e1] tabular-nums whitespace-nowrap shrink-0">
               BDT {item.samplePriceBdt}
             </span>
           </div>
 
-          <p className="text-sm sm:text-base text-[#c5c2b2] leading-relaxed">
+          <p className="text-sm sm:text-base text-[#94a3b8] leading-relaxed">
             {item.description}
           </p>
         </div>
 
         {item.spiceNote && (
-          <div className="pt-4 border-t border-[#afa88c]/15 flex items-center justify-between text-xs text-[#c5c2b2]">
+          <div className="pt-4 border-t border-[#cbd5e1]/15 flex items-center justify-between text-xs text-[#94a3b8]">
             <span>Flavor Profile</span>
             <span className="text-[#f8f6ef]/90">{item.spiceNote}</span>
           </div>
@@ -151,19 +151,19 @@ export function MenuSection() {
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12"
         >
           <div className="max-w-2xl">
-            <p className="text-sm tracking-wide text-[#afa88c] mb-3">
+            <p className="text-sm tracking-wide text-[#cbd5e1] mb-3">
               Curated Thai Kitchen
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef] mb-4">
               Explore Our Menu
             </h2>
-            <p className="text-base sm:text-lg text-[#c5c2b2] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#94a3b8] leading-relaxed">
               Discover comforting Thai favorites, vibrant flavors, and dishes
               made to bring people together.
             </p>
           </div>
 
-          <p className="text-xs sm:text-sm text-[#c5c2b2]/90 max-w-sm lg:text-right leading-relaxed border-t lg:border-t-0 pt-4 lg:pt-0 border-[#afa88c]/15">
+          <p className="text-xs sm:text-sm text-[#94a3b8]/90 max-w-sm lg:text-right leading-relaxed border-t lg:border-t-0 pt-4 lg:pt-0 border-[#cbd5e1]/15">
             Sample showcase: dish names, descriptions, and BDT prices shown
             below are editable sample placeholders awaiting the finalized menu.
           </p>
@@ -173,7 +173,7 @@ export function MenuSection() {
         <div
           role="tablist"
           aria-label="Menu categories"
-          className="flex items-center gap-2 overflow-x-auto pb-3 mb-10 border-b border-[#afa88c]/20"
+          className="flex items-center gap-2 overflow-x-auto pb-3 mb-10 border-b border-[#cbd5e1]/20"
         >
           {(['All', ...MENU_CATEGORIES] as const).map((category) => {
             const isActive = selectedCategory === category;
@@ -184,10 +184,10 @@ export function MenuSection() {
                 type="button"
                 aria-selected={isActive}
                 onClick={() => setSelectedCategory(category)}
-                className={`px-4 py-2.5 text-sm font-medium transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c] ${
+                className={`px-4 py-2.5 text-sm font-medium transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1] ${
                   isActive
-                    ? 'bg-[#afa88c] text-[#063138]'
-                    : 'text-[#c5c2b2] hover:text-[#f8f6ef] hover:bg-[#0a4147]'
+                    ? 'bg-[#cbd5e1] text-[#063138]'
+                    : 'text-[#94a3b8] hover:text-[#f8f6ef] hover:bg-[#0a4147]'
                 }`}
               >
                 {category}
@@ -213,7 +213,7 @@ export function MenuSection() {
           <button
             type="button"
             onClick={() => setFullMenuOpen(true)}
-            className="inline-flex items-center gap-3 px-8 py-4 text-sm sm:text-base font-medium bg-[#afa88c] text-[#063138] hover:bg-[#c5c2b2] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
+            className="inline-flex items-center gap-3 px-8 py-4 text-sm sm:text-base font-medium bg-[#cbd5e1] text-[#063138] hover:bg-[#94a3b8] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f8f6ef]"
           >
             <BookOpen className="w-4 h-4" />
             <span>View Full Menu</span>
@@ -241,16 +241,16 @@ export function MenuSection() {
               exit={{opacity: 0, y: 14, scale: 0.98}}
               transition={{duration: 0.25, ease: [0.16, 1, 0.3, 1]}}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-4xl max-h-[88vh] overflow-y-auto bg-[#063138] border border-[#afa88c]/35 shadow-2xl"
+              className="w-full max-w-4xl max-h-[88vh] overflow-y-auto bg-[#063138] border border-[#cbd5e1]/35 shadow-2xl"
             >
-              <div className="sticky top-0 z-10 bg-[#063138]/95 backdrop-blur-md border-b border-[#afa88c]/20 px-6 sm:px-10 py-5 flex items-center justify-between gap-4">
+              <div className="sticky top-0 z-10 bg-[#063138]/95 backdrop-blur-md border-b border-[#cbd5e1]/20 px-6 sm:px-10 py-5 flex items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <UtensilsCrossed className="w-5 h-5 text-[#afa88c]" />
+                  <UtensilsCrossed className="w-5 h-5 text-[#cbd5e1]" />
                   <div>
                     <h3 className="font-serif text-xl sm:text-2xl text-[#f8f6ef]">
                       Sukumvit Full Menu
                     </h3>
-                    <p className="text-xs text-[#c5c2b2]">
+                    <p className="text-xs text-[#94a3b8]">
                       Editable sample menu · All prices shown in BDT (sample)
                     </p>
                   </div>
@@ -259,7 +259,7 @@ export function MenuSection() {
                   type="button"
                   onClick={() => setFullMenuOpen(false)}
                   aria-label="Close full menu"
-                  className="w-10 h-10 inline-flex items-center justify-center text-[#c5c2b2] hover:text-[#f8f6ef] border border-[#afa88c]/25 hover:border-[#afa88c] transition-colors cursor-pointer"
+                  className="w-10 h-10 inline-flex items-center justify-center text-[#94a3b8] hover:text-[#f8f6ef] border border-[#cbd5e1]/25 hover:border-[#cbd5e1] transition-colors cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -273,13 +273,13 @@ export function MenuSection() {
                   return (
                     <section key={category}>
                       <div className="flex items-center gap-4 mb-5">
-                        <h4 className="font-serif text-2xl text-[#afa88c]">
+                        <h4 className="font-serif text-2xl text-[#cbd5e1]">
                           {category}
                         </h4>
-                        <span className="h-px flex-1 bg-[#afa88c]/20" aria-hidden="true" />
+                        <span className="h-px flex-1 bg-[#cbd5e1]/20" aria-hidden="true" />
                       </div>
 
-                      <div className="divide-y divide-[#afa88c]/15">
+                      <div className="divide-y divide-[#cbd5e1]/15">
                         {categoryItems.map((item) => (
                           <div
                             key={item.id}
@@ -291,17 +291,17 @@ export function MenuSection() {
                                   {item.name}
                                 </span>
                                 {item.highlight && (
-                                  <span className="text-xs text-[#afa88c]">
+                                  <span className="text-xs text-[#cbd5e1]">
                                     · {item.highlight}
                                   </span>
                                 )}
                               </div>
-                              <p className="text-sm text-[#c5c2b2] mt-1 leading-relaxed">
+                              <p className="text-sm text-[#94a3b8] mt-1 leading-relaxed">
                                 {item.description}
                               </p>
                             </div>
 
-                            <span className="font-serif text-lg text-[#afa88c] tabular-nums whitespace-nowrap shrink-0">
+                            <span className="font-serif text-lg text-[#cbd5e1] tabular-nums whitespace-nowrap shrink-0">
                               BDT {item.samplePriceBdt}
                             </span>
                           </div>

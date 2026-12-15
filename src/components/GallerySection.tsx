@@ -49,14 +49,14 @@ export function GallerySection() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12"
         >
           <div>
-            <p className="text-sm tracking-wide text-[#afa88c] mb-3">
+            <p className="text-sm tracking-wide text-[#cbd5e1] mb-3">
               Visual Journal
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-[#f8f6ef]">
               A Glimpse of Sukumvit
             </h2>
           </div>
-          <p className="text-sm sm:text-base text-[#c5c2b2] max-w-md leading-relaxed">
+          <p className="text-sm sm:text-base text-[#94a3b8] max-w-md leading-relaxed">
             Select any photograph to view closer details of our Thai dishes,
             fresh ingredients, and welcoming dining atmosphere.
           </p>
@@ -77,7 +77,7 @@ export function GallerySection() {
                 ease: [0.16, 1, 0.3, 1],
               }}
               aria-label={`Open gallery image: ${item.caption}`}
-              className={`${item.spanClass} ${item.aspectClass} md:aspect-auto md:min-h-[300px] lg:min-h-[340px] group relative overflow-hidden bg-[#063138] border border-[#afa88c]/20 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]`}
+              className={`${item.spanClass} ${item.aspectClass} md:aspect-auto md:min-h-[300px] lg:min-h-[340px] group relative overflow-hidden bg-[#063138] border border-[#cbd5e1]/20 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]`}
             >
               <img
                 src={item.src}
@@ -89,12 +89,12 @@ export function GallerySection() {
               <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#063138]/90 via-[#063138]/35 to-transparent opacity-90 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4">
                 <div>
-                  <p className="text-xs text-[#afa88c] mb-1">{item.category}</p>
+                  <p className="text-xs text-[#cbd5e1] mb-1">{item.category}</p>
                   <p className="font-serif text-base sm:text-lg text-[#f8f6ef] leading-snug">
                     {item.caption}
                   </p>
                 </div>
-                <span className="w-9 h-9 border border-[#afa88c]/40 bg-[#063138]/75 text-[#f8f6ef] inline-flex items-center justify-center shrink-0 opacity-85 group-hover:opacity-100 group-hover:border-[#afa88c] transition-all">
+                <span className="w-9 h-9 border border-[#cbd5e1]/40 bg-[#063138]/75 text-[#f8f6ef] inline-flex items-center justify-center shrink-0 opacity-85 group-hover:opacity-100 group-hover:border-[#cbd5e1] transition-all">
                   <Expand className="w-4 h-4" />
                 </span>
               </div>
@@ -119,10 +119,10 @@ export function GallerySection() {
           >
             {/* Lightbox Top Bar */}
             <div
-              className="flex items-center justify-between text-sm text-[#c5c2b2]"
+              className="flex items-center justify-between text-sm text-[#94a3b8]"
               onClick={(e) => e.stopPropagation()}
             >
-              <span className="tabular-nums text-[#afa88c]">
+              <span className="tabular-nums text-[#cbd5e1]">
                 {String(activeIndex + 1).padStart(2, '0')} /{' '}
                 {String(GALLERY_ITEMS.length).padStart(2, '0')}
               </span>
@@ -130,7 +130,7 @@ export function GallerySection() {
                 type="button"
                 onClick={handleClose}
                 aria-label="Close lightbox"
-                className="w-11 h-11 inline-flex items-center justify-center border border-[#afa88c]/30 text-[#f8f6ef] hover:border-[#afa88c] transition-colors cursor-pointer"
+                className="w-11 h-11 inline-flex items-center justify-center border border-[#cbd5e1]/30 text-[#f8f6ef] hover:border-[#cbd5e1] transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -145,7 +145,7 @@ export function GallerySection() {
                 type="button"
                 onClick={handlePrev}
                 aria-label="Previous image"
-                className="hidden sm:inline-flex items-center justify-center w-12 h-12 border border-[#afa88c]/30 bg-[#063138]/80 text-[#f8f6ef] hover:border-[#afa88c] hover:text-[#afa88c] transition-colors mr-4 shrink-0 cursor-pointer"
+                className="hidden sm:inline-flex items-center justify-center w-12 h-12 border border-[#cbd5e1]/30 bg-[#063138]/80 text-[#f8f6ef] hover:border-[#cbd5e1] hover:text-[#cbd5e1] transition-colors mr-4 shrink-0 cursor-pointer"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
@@ -162,7 +162,7 @@ export function GallerySection() {
                   src={activeItem.src}
                   alt={activeItem.alt}
                   referrerPolicy="no-referrer"
-                  className="max-h-[65vh] w-auto max-w-full object-contain border border-[#afa88c]/25"
+                  className="max-h-[65vh] w-auto max-w-full object-contain border border-[#cbd5e1]/25"
                 />
               </motion.div>
 
@@ -170,7 +170,7 @@ export function GallerySection() {
                 type="button"
                 onClick={handleNext}
                 aria-label="Next image"
-                className="hidden sm:inline-flex items-center justify-center w-12 h-12 border border-[#afa88c]/30 bg-[#063138]/80 text-[#f8f6ef] hover:border-[#afa88c] hover:text-[#afa88c] transition-colors ml-4 shrink-0 cursor-pointer"
+                className="hidden sm:inline-flex items-center justify-center w-12 h-12 border border-[#cbd5e1]/30 bg-[#063138]/80 text-[#f8f6ef] hover:border-[#cbd5e1] hover:text-[#cbd5e1] transition-colors ml-4 shrink-0 cursor-pointer"
               >
                 <ChevronRight className="w-5 h-5" />
               </button>
@@ -182,7 +182,7 @@ export function GallerySection() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="text-center sm:text-left">
-                <p className="text-xs text-[#afa88c] mb-1">{activeItem.category}</p>
+                <p className="text-xs text-[#cbd5e1] mb-1">{activeItem.category}</p>
                 <p className="font-serif text-lg sm:text-xl text-[#f8f6ef]">
                   {activeItem.caption}
                 </p>
@@ -192,7 +192,7 @@ export function GallerySection() {
                   type="button"
                   onClick={handlePrev}
                   aria-label="Previous image"
-                  className="w-11 h-11 inline-flex items-center justify-center border border-[#afa88c]/30 text-[#f8f6ef]"
+                  className="w-11 h-11 inline-flex items-center justify-center border border-[#cbd5e1]/30 text-[#f8f6ef]"
                 >
                   <ChevronLeft className="w-5 h-5" />
                 </button>
@@ -200,7 +200,7 @@ export function GallerySection() {
                   type="button"
                   onClick={handleNext}
                   aria-label="Next image"
-                  className="w-11 h-11 inline-flex items-center justify-center border border-[#afa88c]/30 text-[#f8f6ef]"
+                  className="w-11 h-11 inline-flex items-center justify-center border border-[#cbd5e1]/30 text-[#f8f6ef]"
                 >
                   <ChevronRight className="w-5 h-5" />
                 </button>

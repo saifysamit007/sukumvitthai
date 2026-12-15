@@ -14,7 +14,7 @@ export function StorySection() {
   return (
     <section
       id="story"
-      className="relative py-24 lg:py-32 bg-[#063138] overflow-hidden border-y border-[#afa88c]/15"
+      className="relative py-24 lg:py-32 bg-[#063138] overflow-hidden border-y border-[#cbd5e1]/15"
     >
       {/* Subtle Thai-inspired geometric pattern accent */}
       <div className="absolute -top-6 -right-6 opacity-60 pointer-events-none">
@@ -31,7 +31,7 @@ export function StorySection() {
             transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-5 flex flex-col justify-center order-2 lg:order-1"
           >
-            <p className="text-sm tracking-wide text-[#afa88c] mb-4">
+            <p className="text-sm tracking-wide text-[#cbd5e1] mb-4">
               Our Story
             </p>
 
@@ -39,7 +39,7 @@ export function StorySection() {
               Inspired by Thailand. Made With Heart.
             </h2>
 
-            <p className="text-base sm:text-lg leading-relaxed text-[#c5c2b2] mb-8">
+            <p className="text-base sm:text-lg leading-relaxed text-[#94a3b8] mb-8">
               At Sukumvit Thai Restaurant, we bring the comforting flavors and
               warm spirit of Thailand closer to home. Our passion lies in
               serving heartfelt Thai food in Bangladesh, creating a welcoming
@@ -50,7 +50,7 @@ export function StorySection() {
               <button
                 type="button"
                 onClick={scrollToHospitality}
-                className="inline-flex items-center gap-2.5 px-6 py-3 text-sm sm:text-base font-medium border border-[#afa88c] text-[#f8f6ef] hover:bg-[#afa88c] hover:text-[#063138] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#afa88c]"
+                className="inline-flex items-center gap-2.5 px-6 py-3 text-sm sm:text-base font-medium border border-[#cbd5e1] text-[#f8f6ef] hover:bg-[#cbd5e1] hover:text-[#063138] transition-colors duration-200 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#cbd5e1]"
               >
                 <span>Get to Know Us</span>
                 <ArrowRight className="w-4 h-4" />
@@ -66,7 +66,7 @@ export function StorySection() {
             transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-7 flex order-1 lg:order-2"
           >
-            <div className="relative w-full overflow-hidden bg-[#0a4147] border border-[#afa88c]/20">
+            <div className="relative w-full overflow-hidden bg-[#0a4147] border border-[#cbd5e1]/20">
               <img
                 src={RESTAURANT_IMAGES.diningRoom}
                 alt="Warm contemporary Thai restaurant dining room with deep teal walls, teakwood tables, and brass pendant lamps"
