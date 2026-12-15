@@ -11,9 +11,10 @@
 }
 
 @layer base {
-  html {
+  html, body {
     background-color: #063138;
     color: #f8f6ef;
+    color-scheme: dark;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
   }
